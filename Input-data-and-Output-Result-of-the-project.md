@@ -24,10 +24,12 @@ For example:
 45.23   20      -167.1     98
 
 
+
 Output File format
 The output file contains information on the found clusters with the moment when the Quality Measure QM is reached for first time. For example:
 First occurrence at t = 24.5 with q = 6.9
 Centers of the clusters:
+
 1.123     34
 -5.3       17.01
 33.56    -23
