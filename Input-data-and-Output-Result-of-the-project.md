@@ -1,10 +1,17 @@
-You will be supplied with the following data 
+You will be supplied with the following data
+
 •	N - number of points
+
 •	K - number of clusters to find
+
 •	LIMIT – the maximum number of iterations for K-MEAN algorithm. 
+
 •	QM – quality measure to stop
+
 •	T – defines the end of time interval [0, T]
+
 •	dT – defines moments t = n*dT, n = { 0, 1, 2, … , T/dT} for which calculate the clusters and the quality
+
 •	Coordinates and Velocities of all points
 
 Input File format
