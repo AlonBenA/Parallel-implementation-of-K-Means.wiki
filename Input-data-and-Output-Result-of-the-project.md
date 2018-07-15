@@ -18,10 +18,15 @@ Input File format
 The first line of the file contains   N    K    T   dT   LIMIT   QM.  Next lines are Initial Positions and Velocities of the points
 For example:
 5000    4    30    0.1    2000       7.3
+
 2.3      4. 5      6. 55     -2.3
+
 76.2   -3.56    50.0        12
+
 …
+
 45.23   20      -167.1     98
+
 
 
 
@@ -31,8 +36,12 @@ First occurrence at t = 24.5 with q = 6.9
 Centers of the clusters:
 
 1.123     34
+
 -5.3       17.01
+
 33.56    -23
+
 14.1      98
+
 
 
